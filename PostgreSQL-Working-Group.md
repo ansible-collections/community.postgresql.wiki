@@ -2,7 +2,7 @@
 
 [![GitHub community.postgresql issues](https://img.shields.io/github/issues/ansible-collections/community.postgresql)](https://github.com/ansible-collections/community.postgresql/issues)
 [![GitHub community.postgresql PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.postgresql)](https://github.com/ansible-collections/community.postgresql/pulls)
-[![postgresql pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/435.svg?label=pinboard+update)](https://github.com/ansible/community/issues/435)
+[![postgresql pinboard](https://img.shields.io/github/issues/detail/last-update/ansible-collections/community.postgresql/30.svg?label=pinboard+update)](https://github.com/ansible-collections/community.postgresql/issues/30)
 
 # PostgreSQL Working Group
 *The PostgreSQL Working Group collaborates on PostgreSQL and PostgreSQL-related technologies (incl. EnterpriseDB) in Ansible.*
