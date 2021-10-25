@@ -15,7 +15,7 @@
 |Name                 |GitHub (+ IRC)                                                 |Role      |Affiliation    |
 |:--------------------|:--------------------------------------------------------------|:---------|:--------------| 
 |Andrew Klychkov      |[Andersson007](https://github.com/Andersson007)                |Leader    |Independent    |
-|Cédric Villemain     |[c2main](https://github.com/c2main) / klando (IRC)             |Member    |Data Bene      |
+|Cédric Villemain     |[c2main](https://github.com/c2main) / klando                   |Member    |[Data Bene](https://data-bene.io/)|
 |Strahinja Kustudic   |[kustodian](https://github.com/kustodian)                      |Reviewer  |Independent    |
 |Sebastiaan Mannem    |[sebasmannem](https://github.com/sebasmannem)                  |Reviewer  |EnterpriseDB   |
 |Abhijit Menon-Sen    |[amenonsen](https://github.com/amenonsen) / crab               |Reviewer  |2ndQuadrant    |
