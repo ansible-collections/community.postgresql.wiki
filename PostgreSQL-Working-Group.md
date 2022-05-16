@@ -12,21 +12,16 @@
 - We have [a PostgreSQL pinboard](https://github.com/ansible/community/issues/435), subscribe to it to stay informed!
 
 ## Community
-|Name                 |GitHub (+ IRC)                                                 |Role      |Affiliation    |
-|:--------------------|:--------------------------------------------------------------|:---------|:--------------| 
-|Andrew Klychkov      |[Andersson007](https://github.com/Andersson007)                |Leader    |Independent    |
-|Cédric Villemain     |[klando](https://github.com/klando) / c2main                   |Member    |[Data Bene](https://data-bene.io/)|
-|Strahinja Kustudic   |[kustodian](https://github.com/kustodian)                      |Reviewer  |Independent    |
-|Sebastiaan Mannem    |[sebasmannem](https://github.com/sebasmannem)                  |Reviewer  |EnterpriseDB   |
-|Abhijit Menon-Sen    |[amenonsen](https://github.com/amenonsen) / crab               |Reviewer  |2ndQuadrant    |
-|Kostiantyn Nemchenko |[kostiantyn-nemchenko](https://github.com/kostiantyn-nemchenko)|Reviewer  |Independent    |
-|Thomas O'Donnell     |[andytom](https://github.com/andytom)                          |Reviewer  |Independent    |
-|Flavien Chantelot    |[Dorn-](https://github.com/Dorn-)                              |Reviewer  |Independent    |
-|Tobias Birkefeld     |[tcraxs](https://github.com/tcraxs)                            |Reviewer  |Independent    |
-|John Scalia          |[jbscalia](https://github.com/jbscalia)                        |Member    |Independent    |
-|Pratik Gadiya        |[pgadiya](https://github.com/pratikgadiya12)                   |Reviewer  |Independent    |
-|Alexander Popov      |[popov83](https://github.com/popov83)                          |Member    |Independent    |
-|Milan Ilic           |[ilicmilan](https://github.com/ilicmilan)                      |Member    |Independent    |
+|Name |GitHub |Role |Affiliation |
+|:--|:--|:--|:--| 
+|Andrew Klychkov |[Andersson007](https://github.com/Andersson007) |Leader |Independent |
+|Cédric Villemain |[klando](https://github.com/klando) |Member |[Data Bene](https://data-bene.io/) |
+|Douglas Hunley |[hunleyd](https://github.com/hunleyd) |Member |[Crunchy Data](https://www.crunchydata.com) |
+|Jim Chanco Jr |[jchancojr](https://github.com/jchancojr) |Member |[EnterpriseDB](https://www.enterprisedb.com) |
+|Abhijit Menon-Sen |[amenonsen](https://github.com/amenonsen) |Reviewer |[2ndQuadrant](https://www.2ndquadrant.com) |
+|Kostiantyn Nemchenko |[kostiantyn-nemchenko](https://github.com/kostiantyn-nemchenko)|Reviewer |Independent |
+|Tobias Birkefeld |[tcraxs](https://github.com/tcraxs) |Reviewer |Independent |
+|David Christensen |[pgguru](https://github.com/pgguru) |Reviewer |[Crunchy Data](https://www.crunchydata.com) |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
@@ -44,19 +39,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Change postgresql_ext module to check double quotes in passed params using module_utils.database.pg_qoute_identifier (the schema param should be presented), see other modules
 - Use pg_quote_identifier for all modules, needs to be rechecked and added where needed
 - Add new module **postgresql_funcs** (create, replace or alter functions)
-
-## Action plan
-
-### v2.10 release
-- Review open pull-requests --
-  [[open PRs|https://github.com/ansible-collections/community.postgresql/pulls]]
-- Review open issues --
-  [[open issues|https://github.com/ansible-collections/community.postgresql/issues]]
-
-## Done for v2.10
-A lot:) thanks everyone!
-
-### future
 
 ## Links
 - [How to use Ansible to manage PostgreSQL](https://opensource.com/article/17/6/ansible-postgresql-operations) on opensource.com
