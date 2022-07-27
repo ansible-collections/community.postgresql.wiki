@@ -18,6 +18,7 @@
 |Cédric Villemain |[klando](https://github.com/klando) |Member |[Data Bene](https://data-bene.io/) |
 |Douglas Hunley |[hunleyd](https://github.com/hunleyd) |Member |[Crunchy Data](https://www.crunchydata.com) |
 |Jim Chanco Jr |[jchancojr](https://github.com/jchancojr) |Member |[EnterpriseDB](https://www.enterprisedb.com) |
+|Felix Hamme |[betanummeric](https://github.com/betanummeric) |Member |[IONOS](https://ionos.com) |
 |Abhijit Menon-Sen |[amenonsen](https://github.com/amenonsen) |Reviewer |[2ndQuadrant](https://www.2ndquadrant.com) |
 |Kostiantyn Nemchenko |[kostiantyn-nemchenko](https://github.com/kostiantyn-nemchenko)|Reviewer |Independent |
 |Tobias Birkefeld |[tcraxs](https://github.com/tcraxs) |Reviewer |Independent |
