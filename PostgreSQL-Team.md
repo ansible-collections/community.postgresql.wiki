@@ -1,0 +1,1 @@
+Join [the team](https://forum.ansible.com/g/PostgreSQLTeam?asc=true&order=) on our shiny [Forum](https://forum.ansible.com/categories)!
